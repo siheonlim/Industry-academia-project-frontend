@@ -1,0 +1,77 @@
+.passenger-wrapper {
+    padding: 1.5rem;
+    background-color: #f9fbfc;         /* 밝은 블루 계열 배경 */
+    border-radius: 8px;
+    border: 1px solid #dce3ea;         /* 연한 회청색 경계 */
+}
+
+.passenger-title {
+    font-size: 1.5rem;
+    margin-bottom: 1rem;
+    color: #2c3e50;                    /* 진한 네이비 계열 텍스트 */
+}
+
+.passenger-list {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+.passenger-item {
+    padding: 0.75rem 1rem;
+    margin-bottom: 0.5rem;
+    background-color: #ffffff;         /* 흰색 카드 */
+    border-left: 4px solid #3498db;    /* 포인트 색상: 파란색 */
+    color: #2c3e50;
+    border-radius: 4px;
+    box-shadow: 0 1px 4px rgba(0, 0, 0, 0.06);  /* 얕은 그림자 */
+    cursor: pointer;
+}
+
+.passenger-loading {
+    color: #95a5a6;                    /* 회색 로딩 텍스트 */
+}
+
+.passenger-detail {
+    margin-top: 0.5rem;
+    padding: 0.5rem 1rem;
+    background-color: #f9f9f9;
+    border-left: 3px solid #3498db;
+    border-radius: 4px;
+}
+
+.passenger-upload-container {
+    display: flex; /* 요소들을 가로로 정렬 */
+    align-items: center; /* 세로 중앙 정렬 */
+    gap: 10px; /* 요소들 간의 간격 */
+    margin-bottom: 20px; /* 아래쪽 여백 */
+    padding: 15px; /* 내부 여백 */
+    border: 1px solid #e0e0e0; /* 연한 회색 테두리 */
+    border-radius: 8px; /* 모서리를 둥글게 */
+    background-color: #f9f9f9; /* 배경색 */
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.05); /* 은은한 그림자 */
+}
+
+.passenger-upload-container input[type="file"] {
+    flex-grow: 1; /* 남은 공간을 채우도록 확장 */
+    border: 1px solid #ccc;
+    border-radius: 4px;
+    padding: 8px;
+    background-color: #fff;
+    cursor: pointer;
+}
+
+.passenger-upload-container button {
+    padding: 10px 15px;
+    border: none;
+    border-radius: 4px;
+    background-color: #007bff; /* 파란색 배경 */
+    color: white; /* 흰색 글자 */
+    font-weight: bold;
+    cursor: pointer;
+    transition: background-color 0.2s ease-in-out;
+}
+
+.passenger-upload-container button:hover {
+    background-color: #0056b3; /* 호버 시 더 어두운 파란색 */
+}

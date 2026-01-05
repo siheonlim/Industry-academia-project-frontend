@@ -1,0 +1,148 @@
+.headquarters-container {
+    padding: 2rem;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+.nav-area {
+    margin-bottom: 1.5rem;
+}
+
+.headquarters-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    grid-template-rows: auto auto;
+    gap: 2rem;
+}
+
+.form-card {
+    background-color: #f9f9f9;
+    border: 1px solid #ddd;
+    border-radius: 10px;
+    padding: 2rem;
+    box-shadow: 0 2px 6px rgba(0, 0, 0, 0.1);
+}
+
+.form-card h2 {
+    font-size: 1.5rem;
+    margin-bottom: 1.5rem;
+    color: #333;
+}
+
+.form-group {
+    display: flex;
+    flex-direction: column;
+    margin-bottom: 1rem;
+}
+
+.form-group label {
+    font-weight: 600;
+    margin-bottom: 0.3rem;
+    color: #555;
+}
+
+.form-group input {
+    width: 100%;
+    padding: 0.5rem;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    font-size: 1rem;
+}
+
+.form-group textarea {
+    width: 100%;
+    height: 120px;
+    padding: 0.5rem;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    font-size: 1rem;
+    resize: vertical;
+}
+
+.submit-btn {
+    margin-top: 1rem;
+    padding: 0.6rem 1.2rem;
+    font-size: 1rem;
+    background-color: #1976d2;
+    color: white;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+    transition: background-color 0.2s ease;
+}
+
+.submit-btn:hover {
+    background-color: #155a9c;
+}
+
+.ship-section {
+    background-color: #f9f9ff;
+    overflow-y: auto;
+    max-height: 700px;
+}
+
+.ship-list {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+.ship-item {
+    background: #fff;
+    padding: 1rem;
+    border: 1px solid #ddd;
+    margin-bottom: 0.75rem;
+    border-radius: 8px;
+}
+
+.status-tag {
+    font-weight: bold;
+    padding: 0.2rem 0.6rem;
+    border-radius: 12px;
+}
+
+.status-tag.departing {
+    background-color: #dff0d8;
+    color: #3c763d;
+}
+
+.status-tag.waiting {
+    background-color: #f2dede;
+    color: #a94442;
+}
+
+.empty-text {
+    color: #999;
+    font-style: italic;
+}
+
+.ship-title {
+    position: sticky;
+    top: 0;
+    background-color: #f9f9ff;
+    padding: 1rem 0;
+    z-index: 10;
+    border-bottom: 1px solid #ddd;
+}
+
+.page-header {
+    text-align: center;
+    margin-bottom: 2rem;
+    padding: 1.5rem;
+    background-color: #e8f4ff;
+    border: 1px solid #cde1f9;
+    border-radius: 10px;
+    box-shadow: 0 2px 6px rgba(0,0,0,0.08);
+}
+
+.page-header h1 {
+    font-size: 2rem;
+    margin-bottom: 0.5rem;
+    color: #1976d2;
+}
+
+.page-header p {
+    font-size: 1rem;
+    color: #555;
+}

@@ -1,0 +1,135 @@
+.navigation-wrapper {
+    padding: 2rem;
+    background-color: #f0f9ff;
+    border-radius: 16px;
+    box-shadow: 0 4px 14px rgba(0, 0, 0, 0.08);
+}
+
+.navigation-title {
+    font-size: 2.2rem;
+    margin-bottom: 1.5rem;
+    color: #0077be;
+    font-weight: 700;
+    text-align: center;
+}
+
+.navigation-controls {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 1rem;
+    margin-bottom: 1.5rem;
+}
+
+.navigation-controls label {
+    font-size: 1.1rem;
+    color: #333;
+}
+
+.navigation-controls select {
+    padding: 0.6rem 1rem;
+    font-size: 1rem;
+    border-radius: 8px;
+    border: 1px solid #ccc;
+    background-color: #fff;
+    transition: all 0.3s;
+}
+
+.navigation-controls select:focus {
+    border-color: #0077be;
+    outline: none;
+    box-shadow: 0 0 0 3px rgba(0, 119, 190, 0.2);
+}
+
+.navigation-map {
+    border: 3px solid #0077be;
+    border-radius: 12px;
+    overflow: hidden;
+    margin-top: 1rem;
+}
+
+/* Tooltip 크기와 색상 조정 */
+.leaflet-tooltip.custom-tooltip {
+    font-size: 1.2rem;
+    font-weight: bold;
+    padding: 6px 10px;
+    border-radius: 6px;
+    color: white !important;
+    border: none !important;
+    box-shadow: 0 2px 6px rgba(0, 0, 0, 0.15);
+}
+
+/* 출발지 전용 tooltip (초록색) */
+.leaflet-tooltip.departure-tooltip {
+    background-color: #28a745 !important;
+}
+
+/* 도착지 전용 tooltip (노랑+검정글씨) */
+.leaflet-tooltip.arrival-tooltip {
+    background-color: #fef24b !important;
+    color: black !important;
+}
+
+
+.route-info-card {
+    margin-top: 2rem;
+    padding: 1.5rem;
+    border-radius: 12px;
+    background-color: #e1f0ff; /* 더 밝은 배경색 */
+    border-left: 6px solid #0077be;
+    box-shadow: 0 2px 6px rgba(0, 0, 0, 0.05);
+}
+
+.route-info-card h3 {
+    margin-bottom: 1rem;
+    font-size: 2rem;
+    color: #005a8c;
+}
+
+.route-info-card ul {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+.route-info-card li {
+    font-size: 1.2rem;
+    color: #333;
+    margin-bottom: 0.5rem;
+}
+
+
+.animated-dashed-line {
+    animation: dashmove 2s linear infinite;
+    stroke-dasharray: 15, 20;
+}
+
+@keyframes dashmove {
+    0% {
+        stroke-dashoffset: 0;
+    }
+    100% {
+        stroke-dashoffset: -35;
+    }
+}
+
+.ship-marker {
+    font-size: 2rem;
+    animation: float 0.5s ease-in-out infinite alternate;
+}
+
+.arrow-marker {
+    font-size: 1.2rem;
+    color: red;
+    animation: floatArrow 1s linear infinite alternate;
+}
+
+@keyframes float {
+    0% { transform: translateY(0px); }
+    100% { transform: translateY(-4px); }
+}
+
+@keyframes floatArrow {
+    0% { transform: translateY(0px); }
+    100% { transform: translateY(-2px); }
+}
